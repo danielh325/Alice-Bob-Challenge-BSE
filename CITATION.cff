@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Cat Qubits: Alice & Bob Challenge (DuQuantum 2026)"
+authors:
+  - family-names: Hwang
+    given-names: Eunchan
+  - family-names: Wu
+    given-names: Joshua
+repository-code: "https://github.com/danielh325/Alice-Bob-Challenge-BSE"
+keywords:
+  - "cat qubits"
+  - "quantum computing"
+  - "open quantum systems"
