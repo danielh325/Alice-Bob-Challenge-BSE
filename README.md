@@ -1,4 +1,21 @@
-# Cat qubits: Introductory and Standard Tracks (Alice & Bob challenge, DuQuantum 2026)
+<div align="center">
+
+# Cat Qubit Simulation
+
+**Simulating a qubit that protects itself from bit flips, one ingredient at a time**
+
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+
+[Results](#results) · [Notebook](intro_track.ipynb) · [Portfolio](https://danielh325.github.io/eunchan/)
+
+<img src="figures/1_1_wigner.png" alt="Wigner functions showing the vacuum growing into a cat state over 3 microseconds" width="100%">
+
+</div>
+
+## Overview
+
+Introductory and Standard Track submission for the **Alice & Bob challenge at DuQuantum 2026**.
 
 We build up a dissipatively stabilized cat qubit one ingredient at a time (Task 1.0), simulate the
 full memory + buffer model (1.1), prove which numerical truncation the results need (1.2), and
@@ -7,6 +24,14 @@ third method of our own that needs no strong drive.
 The [Standard Track](#standard-track-section-2-bit-flips-phase-flips-and-readout) then measures the
 bit-flip and phase-flip times (2.1, 2.2), reads the qubit out through the buffer (2.3), derives the
 circuit terms and tests three ways to read out faster without flipping the cat (2.4).
+
+## Highlights
+
+- **State preparation 14× more accurate** than our next best method, with realistic circuit terms included.
+- Bit-flip time, phase-flip time and readout simulated through the full memory and buffer model.
+- **More than 400 tests**, with each physics module checked against an analytic result.
+
+**Contents:** [Reproduce](#reproduce) · [Results](#results) · [How we verified things](#how-we-verified-things) · [Known limitations](#known-limitations) · [Reproduce (Track 2)](#reproduce-track-2) · [Results (Track 2)](#results-track-2) · [How we verified things (Track 2)](#how-we-verified-things-track-2) · [Known limitations (Track 2)](#known-limitations-track-2) · [AI use](#ai-use)
 
 ## Reproduce
 
@@ -238,3 +263,13 @@ It also ran the simulations. It caught and fixed the solver-tolerance artifact a
 non-physical (negative) populations. We checked the physics arguments (parity conservation,
 mean-field offset, basin model, adiabatic condition) against the challenge text and the tutorials.
 *TODO (team): say who reviewed which parts and what you changed.*
+
+---
+
+<div align="center">
+
+**Eunchan (Daniel) Hwang** · BME + CS at Duke
+
+[Portfolio](https://danielh325.github.io/eunchan/) · [GitHub](https://github.com/danielh325) · [LinkedIn](https://www.linkedin.com/in/eunchan-hwang) · [Google Scholar](https://scholar.google.com/citations?user=YrZVmdQAAAAJ) · [Email](mailto:eunchan.hwang@duke.edu)
+
+</div>
