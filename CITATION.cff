@@ -7,6 +7,7 @@ authors:
     given-names: Eunchan
   - family-names: Wu
     given-names: Joshua
+license: MIT
 repository-code: "https://github.com/danielh325/Alice-Bob-Challenge-BSE"
 keywords:
   - "cat qubits"

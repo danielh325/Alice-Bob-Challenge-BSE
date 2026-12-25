@@ -10,6 +10,7 @@
 <a href="track2_demo.ipynb"><img alt="Notebook: Standard track" src="https://img.shields.io/badge/Notebook-Standard%20track-F37626?style=flat-square&logo=jupyter&logoColor=white"></a>
 <a href="GUIDE.md"><img alt="Guide: Plain language" src="https://img.shields.io/badge/Guide-Plain%20language-555555?style=flat-square"></a>
 <a href="https://github.com/danielh325/Alice-Bob-Challenge-BSE/releases/tag/v1.0.0"><img alt="Code: v1.0.0" src="https://img.shields.io/badge/Code-v1.0.0-2E7D32?style=flat-square&logo=github&logoColor=white"></a>
+<a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-6A1B9A?style=flat-square"></a>
 
 <img src="figures/1_1_wigner.png" alt="Wigner functions showing the vacuum growing into a cat state over 3 microseconds" width="100%">
 
@@ -279,7 +280,7 @@ mean-field offset, basin model, adiabatic condition) against the challenge text 
 
 ## License
 
-No license has been chosen for this code yet, so please ask before reusing it. The challenge prompt and the three tutorial notebooks belong to Alice & Bob.
+The code is released under the [MIT License](LICENSE). The challenge prompt and the three tutorial notebooks belong to Alice & Bob.
 
 ## Contact
 
