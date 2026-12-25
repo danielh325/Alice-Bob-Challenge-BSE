@@ -1,37 +1,38 @@
 <div align="center">
 
-# Cat Qubit Simulation
+# Dissipatively Stabilized Cat Qubits: State Preparation, Bit Flips and Faster Readout
 
-**Simulating a qubit that protects itself from bit flips, one ingredient at a time**
+<a href="https://eunchan.dev"><b>Eunchan Hwang</b></a> · <b>Joshua Wu</b>
 
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+**Alice &amp; Bob Challenge · DuQuantum 2026**
 
-[Results](#results) · [Notebook](intro_track.ipynb) · [Portfolio](https://danielh325.github.io/eunchan/)
+<a href="intro_track.ipynb"><img alt="Notebook: Introductory track" src="https://img.shields.io/badge/Notebook-Introductory%20track-F37626?style=flat-square&logo=jupyter&logoColor=white"></a>
+<a href="track2_demo.ipynb"><img alt="Notebook: Standard track" src="https://img.shields.io/badge/Notebook-Standard%20track-F37626?style=flat-square&logo=jupyter&logoColor=white"></a>
+<a href="GUIDE.md"><img alt="Guide: Plain language" src="https://img.shields.io/badge/Guide-Plain%20language-555555?style=flat-square"></a>
+<a href="https://github.com/danielh325/Alice-Bob-Challenge-BSE/releases/tag/v1.0.0"><img alt="Code: v1.0.0" src="https://img.shields.io/badge/Code-v1.0.0-2E7D32?style=flat-square&logo=github&logoColor=white"></a>
 
 <img src="figures/1_1_wigner.png" alt="Wigner functions showing the vacuum growing into a cat state over 3 microseconds" width="100%">
 
 </div>
 
+**In short:** a cat qubit protects itself from bit flips. We simulate one from first principles, prepare a definite logical state **14× more accurately** than our next best method, and show a readout that is **17–52× faster** than the standard drive in our simulations.
+
+## News
+
+- **2026-12-25** · Code release v1.0.0.
+
+## What is released
+
+- [x] `catqubit`, a tested Python package for the physics
+- [x] Notebooks and study scripts behind every number and figure
+- [x] Saved results in `results/`
+- [x] Slides, and a [plain-language guide](GUIDE.md)
+
+**Contents:** [Reproduce](#reproduce) · [Results](#results) · [How we verified things](#how-we-verified-things) · [Known limitations](#known-limitations) · [Standard Track](#standard-track-section-2-bit-flips-phase-flips-and-readout) · [Results (Track 2)](#results-track-2) · [Known limitations (Track 2)](#known-limitations-track-2) · [AI use](#ai-use) · [Citation](#citation)
+
 ## Overview
 
-Introductory and Standard Track submission for the **Alice & Bob challenge at DuQuantum 2026**.
-
-We build up a dissipatively stabilized cat qubit one ingredient at a time (Task 1.0), simulate the
-full memory + buffer model (1.1), prove which numerical truncation the results need (1.2), and
-show what state inflation prepares and how to prepare a definite codeword instead (1.3), including a
-third method of our own that needs no strong drive.
-The [Standard Track](#standard-track-section-2-bit-flips-phase-flips-and-readout) then measures the
-bit-flip and phase-flip times (2.1, 2.2), reads the qubit out through the buffer (2.3), derives the
-circuit terms and tests three ways to read out faster without flipping the cat (2.4).
-
-## Highlights
-
-- **State preparation 14× more accurate** than our next best method, with realistic circuit terms included.
-- Bit-flip time, phase-flip time and readout simulated through the full memory and buffer model.
-- **More than 400 tests**, with each physics module checked against an analytic result.
-
-**Contents:** [Reproduce](#reproduce) · [Results](#results) · [How we verified things](#how-we-verified-things) · [Known limitations](#known-limitations) · [Reproduce (Track 2)](#reproduce-track-2) · [Results (Track 2)](#results-track-2) · [How we verified things (Track 2)](#how-we-verified-things-track-2) · [Known limitations (Track 2)](#known-limitations-track-2) · [AI use](#ai-use)
+The Introductory Track builds the qubit one ingredient at a time (Task 1.0), simulates the full memory and buffer model (1.1), finds the numerical truncation the results need (1.2), and prepares a definite codeword (1.3), including a third method of our own that needs no strong drive. The [Standard Track](#standard-track-section-2-bit-flips-phase-flips-and-readout) measures bit-flip and phase-flip times (2.1, 2.2), reads the qubit through the buffer (2.3), and tests ways to read faster without flipping it (2.4).
 
 ## Reproduce
 
@@ -264,12 +265,32 @@ non-physical (negative) populations. We checked the physics arguments (parity co
 mean-field offset, basin model, adiabatic condition) against the challenge text and the tutorials.
 *TODO (team): say who reviewed which parts and what you changed.*
 
+## Citation
+
+```bibtex
+@software{hwang2026catqubit,
+  author  = {Hwang, Eunchan and Wu, Joshua},
+  title   = {Dissipatively Stabilized Cat Qubits: State Preparation, Bit Flips and Faster Readout},
+  year    = {2026},
+  version = {1.0.0},
+  url     = {https://github.com/danielh325/Alice-Bob-Challenge-BSE}
+}
+```
+
+## License
+
+No license has been chosen for this code yet, so please ask before reusing it. The challenge prompt and the three tutorial notebooks belong to Alice & Bob.
+
+## Contact
+
+Questions and bug reports are welcome in [Issues](https://github.com/danielh325/Alice-Bob-Challenge-BSE/issues), or email [eunchan.hwang@duke.edu](mailto:eunchan.hwang@duke.edu). If this work helps yours, a star helps other people find it.
+
 ---
 
 <div align="center">
 
 **Eunchan (Daniel) Hwang** · BME + CS at Duke
 
-[Portfolio](https://danielh325.github.io/eunchan/) · [GitHub](https://github.com/danielh325) · [LinkedIn](https://www.linkedin.com/in/eunchan-hwang) · [Google Scholar](https://scholar.google.com/citations?user=YrZVmdQAAAAJ) · [Email](mailto:eunchan.hwang@duke.edu)
+[Portfolio](https://eunchan.dev) · [GitHub](https://github.com/danielh325) · [LinkedIn](https://www.linkedin.com/in/eunchan-hwang) · [Google Scholar](https://scholar.google.com/citations?user=YrZVmdQAAAAJ) · [Email](mailto:eunchan.hwang@duke.edu)
 
 </div>
