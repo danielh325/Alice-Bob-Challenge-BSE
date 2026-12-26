@@ -22,7 +22,7 @@ def code(text: str) -> None:
 md(r"""
 # Alice & Bob cat-qubit challenge: Introductory Track
 
-This notebook reproduces every figure and number in our write-up (`README.md`). The physics
+This notebook reproduces every figure and number in our write-up (`docs/RESULTS.md`). The physics
 lives in the tested `catqubit` package; the cells here only run simulations and plot them.
 Run `pytest` to check the package (97 tests, including the analytic checks quoted below).
 

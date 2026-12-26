@@ -25,10 +25,10 @@ def code(text: str) -> None:
 md(r"""
 # Alice & Bob cat-qubit challenge: Standard Track demo
 
-This notebook is the live demo for Section 2 of our write-up (`README.md`). Each section first
+This notebook is the live demo for Section 2 of our write-up (`docs/RESULTS.md`). Each section first
 **recomputes one headline number live** with the tested `catqubit` package (seconds per cell), then
 loads the full sweep from `results/` and shows its figure. The full sweeps are reproduced by the
-scripts in `studies/` (see the README's *Reproduce (Track 2)* table).
+scripts in `studies/` (see its *Reproduce (Track 2)* table).
 
 Units: $\hbar = 1$, time in µs, rates in rad/µs. Convention: $\Gamma_X$ is the decay rate of
 $\mathrm{Re}\langle a\rangle$, i.e. the sum of the two one-way flip rates.
