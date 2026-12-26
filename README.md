@@ -6,6 +6,7 @@
 
 [Eunchan Hwang](https://eunchan.dev) and Joshua Wu · Alice &amp; Bob Challenge, DuQuantum 2026
 
+<a href="https://danielh325.github.io/cat/"><img alt="Live site: Cat Qubit Lab" src="https://img.shields.io/badge/Live%20site-Cat%20Qubit%20Lab-D63408?style=flat-square"></a>
 <a href="docs/RESULTS.md"><img alt="Report: Full results" src="https://img.shields.io/badge/Report-Full%20results-0B4F8A?style=flat-square"></a>
 <a href="GUIDE.md"><img alt="Guide: Plain language" src="https://img.shields.io/badge/Guide-Plain%20language-555555?style=flat-square"></a>
 <a href="intro_track.ipynb"><img alt="Notebook: Introductory track" src="https://img.shields.io/badge/Notebook-Introductory%20track-F37626?style=flat-square"></a>
@@ -19,12 +20,13 @@
 
 **In short:** a cat qubit protects itself from bit flips. We simulate one from first principles, prepare a definite logical state **14× more accurately** than our next best method, and show a readout that is **17–52× faster** than the standard drive in our simulations.
 
-New to cat qubits? Start with the [plain-language guide](GUIDE.md).
+New to cat qubits? **[Grow one in your browser](https://danielh325.github.io/cat/)**, then read the [plain-language guide](GUIDE.md).
 
 **Built with** Python · Dynamiqs · JAX · SciPy · pytest
 
 ## What is released
 
+- [x] [Cat Qubit Lab](https://danielh325.github.io/cat/), an interactive 3D page that solves the model live in the browser (`docs/`, tested with `node --test docs/`)
 - [x] `catqubit`, a Python package for the physics, with **449 tests**
 - [x] Notebooks and study scripts behind every number and figure
 - [x] Saved results in `results/`
@@ -70,6 +72,7 @@ tests/               its tests
 studies/             one script per task, writing to results/ and figures/
 intro_track.ipynb    Introductory track, every number and figure
 track2_demo.ipynb    Standard track, live demo
+docs/index.html      Cat Qubit Lab, the live page (its physics is in docs/physics.js)
 docs/RESULTS.md      full results, checks and limitations
 *_deck.html          slides (keep each -assets/ folder beside its deck)
 ```
